@@ -60,6 +60,8 @@ extends Node2D
 ## Scène de bâtiment par défaut
 @export var building_scene: PackedScene = preload("res://Scenes/Building.tscn")
 @export var farm_scene: PackedScene = preload("res://Scenes/farm.tscn")
+@export var usine_scene: PackedScene = preload("res://Scenes/usine.tscn")
+@export var bureaux_scene: PackedScene = preload("res://Scenes/bureaux.tscn")
 
 ## Fenêtre Quitter
 @onready var fenetre_exit: ConfirmationDialog = $FenetreExit
@@ -408,10 +410,10 @@ func _on_ferme_pressed() -> void:
 	start_placement(farm_scene)
 	
 func _on_usine_pressed() -> void:
-	start_placement(building_scene)
+	start_placement(usine_scene)
 
 func _on_gratteciel_pressed() -> void:
-	start_placement(building_scene)
+	start_placement(bureaux_scene)
 
 func _on_tour_pressed() -> void:
 	start_placement(building_scene)
